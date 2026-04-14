@@ -1,0 +1,36 @@
+li.Ex {
+    color: rgb(255, 109, 201);
+    background-color: rgb(0, 0, 0);
+}
+div p.Ex{
+    color: lime;
+    background-color: rgb(145, 41, 79);
+}
+p.Ex{
+    color: aqua;
+    background-color: brown;
+}
+*{
+    margin:3px;
+    padding:2px;
+}
+body > p{
+    color: blueviolet;
+}
+a:visited{
+    color: brown;
+}
+a:link{
+    color: green;
+}
+a:active{
+    color: aqua;
+    background-color: black;
+}
+a:hover{
+    background-color: deeppink;
+}
+p:first-child{
+    color: yellow;
+    background-color:red;
+}

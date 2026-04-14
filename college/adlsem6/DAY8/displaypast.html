@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head><title>Past Students</title></head>
+<body>
+
+<h2>Past Students</h2>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>Sl No</th>
+            <th>Name</th>
+            <th>Roll No</th>
+            <th>Email</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody id="studentList"></tbody>
+</table>
+
+<br><a href="index.html">Home</a>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script>
+    function loadStudents() {
+        $.get('api/list-api.php?filter=past', function(data) {
+            var students = JSON.parse(data);
+            var html = '';
+
+            $.each(students, function(i, s) {
+                html += '<tr>';
+                html += '<td>' + (i + 1) + '</td>';
+                html += '<td>' + s.name + '</td>';
+                html += '<td>' + s.rollno + '</td>';
+                html += '<td>' + s.email + '</td>';
+                html += '<td>';
+                html += '<button onclick="restoreStudent(' + s.id + ')">Restore</button>';
+                html += '</td>';
+                html += '</tr>';
+            });
+
+            $('#studentList').html(html);
+        });
+    }
+
+    function restoreStudent(id) {
+        if (!confirm('Restore this student?')) return;
+
+        $.post('api/restore-api.php', { id: id }, function(data) {
+            var res = JSON.parse(data);
+            alert(res.message);
+            loadStudents();
+        });
+    }
+
+    loadStudents();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Grechen+Fuemen&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Monomakh&display=swap');
+
+* {
+    background-color: black;
+}
+
+h2 {
+    color: red;
+    font-family: cursive;
+    font-weight: 900;
+}
+
+p {
+    color: aqua;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+
+}
+
+#one {
+    color: rgb(51, 30, 111);
+    text-decoration: underline;
+    letter-spacing: 7px;
+    text-decoration-color: rgb(255, 0, 230);
+    text-align: center;
+}
+
+footer p {
+    color: rgb(15, 217, 25);
+    font-family: "Grechen Fuemen", serif;
+    font-weight: lighter;
+    font-style: normal;
+    font-size: 25px;
+    line-height: 1.6;
+}
+
+h3 {
+    color: coral;
+    font-family: "Monomakh", serif;
+    font-style: normal;
+    text-transform: capitalize;
+    text-indent: 45px;
+}
+
+.lorem {
+    color: yellow;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: normal;
+    width: 50px;
+    border: 2px solid white;
+    /* text-overflow: clip; */
+    /* overflow:hidden; */
+    word-break: break-all;
+}

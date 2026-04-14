@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <h2>FORM FOR WEB-DEV</h2>
+    
+    <form method="POST">
+        <div>
+            <label for="Username">Enter your Username</label>
+            <input type="text" id="Username" name="Username" placeholder="Enter your Username">
+            <!-- name is used to set name of input,The "placeholder" provides a hint inside the input field.
+            ,id is used linking label,js and css link
+            The "name" attribute is used in form submission.
+           <label> provides a text label for the input field -->
+        </div>
+        <div>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">MALE</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">FEMALE</label>
+        </div>
+        <div>
+            <input type="checkbox" name="subscribe" id="subscribe" value="yes">
+            <label for="subscribe">Subscribe for my Newletter</label>
+        </div>
+        <div>
+            <label for="comment">Enter your comments</label>
+            <br>
+            <textarea name="comment" id="comment" cols="30" rows="10"></textarea>
+        </div>
+        <div>
+            <label for="fruit">Fruit</label>
+            <select name="fruit" id="fruit">
+                <option value="apple">Apple</option>
+                <option value="banana">Banana</option>
+                <option value="cherry">Cherry</option>
+            </select>
+        </div>
+        </form>
+    <!-- form can take two method, 
+     1.post:we need to push large amt of data(encrypted i.e.not in url)
+     2.get:we need to notify server something/retrive data 
+     while action is used to specify url to which form interact-->
+     <!-- method and action non compulsary.
+      No action:forms send data to same page
+      No method:default GET -->
+
+</body>
+</html>
